@@ -28,7 +28,7 @@ A aplicação identifica informações relevantes da mensagem e organiza em camp
 Pessoas podem descrever uma mesma situação de maneiras muito diferentes. O modelo permite interpretar o contexto e a intenção da mensagem, identificando as informações necessárias para sua classificação e organização.
 
 ## Evolução do projeto
-- [ ] Básico
-- [ ] Intermediário
+- [X] Básico
+- [X] Intermediário
 - [ ] Avançado
 
