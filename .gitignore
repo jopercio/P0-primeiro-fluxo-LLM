@@ -1,13 +1,23 @@
-# Ambiente virtual
+# ambientes virtuais Python
 .venv/
+.venv-*/
 venv/
+venv-*/
+venv-teste/
 
-# Credenciais
+# arquivos de ambientes virtuais criados na raiz por engano
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# credenciais
 .env
 
-# Cache Python
+# cache Python e testes
 __pycache__/
 *.py[cod]
+.pytest_cache/
 
-# Configurações locais
+# configurações locais
 .vscode/

@@ -8,13 +8,11 @@ def main():
     load_dotenv()
     prompt = carregar_prompt()
     mensagem = entrada_usuario(prompt)
-
-    if mensagem is None:
-        return
     
     resultado = classificar_solicitacao(mensagem)
 
-    print(resultado)
+    if resultado:
+        print(resultado)
 
 if __name__ == "__main__":
     main()
