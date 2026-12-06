@@ -80,4 +80,4 @@ Como próximo passo de aprimoramento, pretende-se aprofundar a avaliação da qu
 
 ## 8. Vídeo de demonstração
 
-**Link:** [Inserir link do vídeo]
+**Link:** [https://youtu.be/mBVljfY3Weo]
